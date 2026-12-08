@@ -1,5 +1,5 @@
-Resumo diário de mineração — 06/12/2026
-(Gerado em 07/12/2026 20:37 BRT)
+Resumo diário de mineração — 07/12/2026
+(Gerado em 08/12/2026 18:46 BRT)
 
 Não foi possível gerar o resumo hoje. Erro: 429 Client Error: Too Many Requests for url: https://api.openai.com/v1/chat/completions
 
